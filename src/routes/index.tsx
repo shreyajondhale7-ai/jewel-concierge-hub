@@ -46,7 +46,7 @@ export const Route = createFileRoute("/")({
   component: LandingPage,
 });
 
-const TELEGRAM_URL = "https://t.me/BeautifulJewelryBot";
+const TELEGRAM_URL = "https://t.me/BeautifuljwelleryBot";
 
 /* ---------- Reusable bits ---------- */
 
