@@ -503,6 +503,24 @@ function Testimonials() {
       name: "Priya S.",
       role: "Senior Analyst, Delhi",
     },
+    {
+      quote:
+        "The hoops are so lightweight I forget I'm wearing them — and the compliments keep coming at client dinners.",
+      name: "Neha R.",
+      role: "Marketing Director, Hyderabad",
+    },
+    {
+      quote:
+        "Ordered for my sister's engagement. The packaging and finish felt like a luxury house — but the bill didn't.",
+      name: "Arjun P.",
+      role: "Consultant, Pune",
+    },
+    {
+      quote:
+        "As a Chennai bride-to-be, I wanted something elegant but not overpriced. This was the perfect trouser-addition.",
+      name: "Kavita T.",
+      role: "Entrepreneur, Chennai",
+    },
   ];
   return (
     <section className="relative py-24 md:py-32">
