@@ -534,9 +534,9 @@ function Testimonials() {
           </div>
         </Reveal>
 
-        <div className="mt-16 grid gap-6 md:grid-cols-3">
+        <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {reviews.map((r, i) => (
-            <Reveal key={r.name} delay={i * 120}>
+            <Reveal key={r.name} delay={i * 100}>
               <figure className="flex h-full flex-col rounded-2xl border border-gold/20 bg-card/40 p-7 transition-all hover:border-gold/50">
                 <div className="flex gap-1">
                   {Array.from({ length: 5 }).map((_, k) => (
