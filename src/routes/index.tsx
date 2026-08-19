@@ -517,7 +517,7 @@ function Testimonials() {
     },
     {
       quote:
-        "As a Chennai bride-to-be, I wanted something elegant but not overpriced. This was the perfect trouser-addition.",
+        "As a Chennai bride-to-be, I wanted something elegant but not overpriced. This was the perfect trousseau addition.",
       name: "Kavita T.",
       role: "Entrepreneur, Chennai",
     },
