@@ -503,6 +503,24 @@ function Testimonials() {
       name: "Priya S.",
       role: "Senior Analyst, Delhi",
     },
+    {
+      quote:
+        "The hoops are so lightweight I forget I'm wearing them — and the compliments keep coming at client dinners.",
+      name: "Neha R.",
+      role: "Marketing Director, Hyderabad",
+    },
+    {
+      quote:
+        "Ordered for my sister's engagement. The packaging and finish felt like a luxury house — but the bill didn't.",
+      name: "Arjun P.",
+      role: "Consultant, Pune",
+    },
+    {
+      quote:
+        "As a Chennai bride-to-be, I wanted something elegant but not overpriced. This was the perfect trousseau addition.",
+      name: "Kavita T.",
+      role: "Entrepreneur, Chennai",
+    },
   ];
   return (
     <section className="relative py-24 md:py-32">
@@ -516,9 +534,9 @@ function Testimonials() {
           </div>
         </Reveal>
 
-        <div className="mt-16 grid gap-6 md:grid-cols-3">
+        <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {reviews.map((r, i) => (
-            <Reveal key={r.name} delay={i * 120}>
+            <Reveal key={r.name} delay={i * 100}>
               <figure className="flex h-full flex-col rounded-2xl border border-gold/20 bg-card/40 p-7 transition-all hover:border-gold/50">
                 <div className="flex gap-1">
                   {Array.from({ length: 5 }).map((_, k) => (
